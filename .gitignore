@@ -1,0 +1,11 @@
+sim/out/
+csrc/
+simv*
+*.daidir
+*.vdb
+*.fsdb
+*.vcd
+*.log
+ucli.key
+vc_hdrs.h
+__pycache__/
